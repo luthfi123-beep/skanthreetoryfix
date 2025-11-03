@@ -1,0 +1,202 @@
+Array
+(
+    [1] => Array
+        (
+            [A] => NAMA
+            [B] => KATEGORI
+            [C] => KODE
+            [D] => JUMLAH
+            [E] => KONDISI
+        )
+
+    [2] => Array
+        (
+            [A] => Router Cisco
+            [B] => jaringan
+            [C] => TKJ001
+            [D] => 5
+            [E] => Baik
+        )
+
+    [3] => Array
+        (
+            [A] => Switch TP-Link
+            [B] => jaringan
+            [C] => TKJ002
+            [D] => 8
+            [E] => Baik
+        )
+
+    [4] => Array
+        (
+            [A] => Laptop Dell
+            [B] => komputer
+            [C] => TKJ003
+            [D] => 10
+            [E] => Perlu Perbaikan
+        )
+
+    [5] => Array
+        (
+            [A] => PC Rakitan
+            [B] => komputer
+            [C] => TKJ004
+            [D] => 6
+            [E] => Baik
+        )
+
+    [6] => Array
+        (
+            [A] => Kabel UTP
+            [B] => jaringan
+            [C] => TKJ005
+            [D] => 50
+            [E] => Baik
+        )
+
+    [7] => Array
+        (
+            [A] => Modem
+            [B] => jaringan
+            [C] => TKJ006
+            [D] => 3
+            [E] => Rusak
+        )
+
+    [8] => Array
+        (
+            [A] => UPS 1000VA
+            [B] => listrik
+            [C] => TKJ007
+            [D] => 4
+            [E] => Baik
+        )
+
+    [9] => Array
+        (
+            [A] => Multimeter
+            [B] => listrik
+            [C] => TKJ008
+            [D] => 7
+            [E] => Perlu Perbaikan
+        )
+
+    [10] => Array
+        (
+            [A] => Power Supply
+            [B] => listrik
+            [C] => TKJ009
+            [D] => 5
+            [E] => Baik
+        )
+
+    [11] => Array
+        (
+            [A] => Server HP
+            [B] => komputer
+            [C] => TKJ010
+            [D] => 2
+            [E] => Baik
+        )
+
+    [12] => Array
+        (
+            [A] => Kipas Pendingin
+            [B] => komputer
+            [C] => TKJ011
+            [D] => 12
+            [E] => Baik
+        )
+
+    [13] => Array
+        (
+            [A] => Patch Panel
+            [B] => jaringan
+            [C] => TKJ012
+            [D] => 6
+            [E] => Perlu Perbaikan
+        )
+
+    [14] => Array
+        (
+            [A] => Crimping Tool
+            [B] => jaringan
+            [C] => TKJ013
+            [D] => 3
+            [E] => Baik
+        )
+
+    [15] => Array
+        (
+            [A] => Proyektor
+            [B] => mesin
+            [C] => TKJ014
+            [D] => 2
+            [E] => Perlu Perbaikan
+        )
+
+    [16] => Array
+        (
+            [A] => Kabel Listrik
+            [B] => listrik
+            [C] => TKJ015
+            [D] => 30
+            [E] => Baik
+        )
+
+    [17] => Array
+        (
+            [A] => Harddisk 1TB
+            [B] => komputer
+            [C] => TKJ016
+            [D] => 8
+            [E] => Baik
+        )
+
+    [18] => Array
+        (
+            [A] => RAM 8GB
+            [B] => komputer
+            [C] => TKJ017
+            [D] => 15
+            [E] => Baik
+        )
+
+    [19] => Array
+        (
+            [A] => Access Point
+            [B] => jaringan
+            [C] => TKJ018
+            [D] => 5
+            [E] => Rusak
+        )
+
+    [20] => Array
+        (
+            [A] => UPS 500VA
+            [B] => listrik
+            [C] => TKJ019
+            [D] => 3
+            [E] => Baik
+        )
+
+    [21] => Array
+        (
+            [A] => Kamera CCTV
+            [B] => energi
+            [C] => TKJ020
+            [D] => 4
+            [E] => Baik
+        )
+
+    [22] => Array
+        (
+            [A] => 
+            [B] => 
+            [C] => 
+            [D] => 
+            [E] => 
+        )
+
+)
+Lewati baris 22 (kosong)
